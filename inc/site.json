@@ -1,0 +1,389 @@
+{
+ "top": [
+  [
+   "Demo",
+   "demo.html",
+   null
+  ],
+  [
+   "Industries",
+   "industries.html",
+   [
+    [
+     "Trading",
+     "industry-trading.html"
+    ],
+    [
+     "Distribution",
+     "industry-distribution.html"
+    ],
+    [
+     "Wholesale and retail",
+     "industry-wholesale-retail.html"
+    ],
+    [
+     "Manufacturing",
+     "industry-manufacturing.html"
+    ],
+    [
+     "Construction",
+     "industry-construction.html"
+    ],
+    [
+     "Engineering",
+     "industry-engineering.html"
+    ],
+    [
+     "Oil and gas",
+     "industry-oil-gas.html"
+    ],
+    [
+     "Food",
+     "industry-food.html"
+    ],
+    [
+     "FMCG",
+     "industry-fmcg.html"
+    ],
+    [
+     "Facilities management",
+     "industry-facilities-management.html"
+    ],
+    [
+     "Education",
+     "industry-education.html"
+    ],
+    [
+     "All industries",
+     "industries.html"
+    ]
+   ]
+  ],
+  [
+   "Pricing",
+   "pricing.html",
+   null
+  ],
+  [
+   "Stories",
+   "stories.html",
+   null
+  ],
+  [
+   "Guides",
+   "guides.html",
+   [
+    [
+     "Guides home",
+     "guides.html"
+    ],
+    [
+     "E-invoicing",
+     "e-invoicing.html"
+    ],
+    [
+     "Process maps",
+     "process-maps.html"
+    ],
+    [
+     "Fit check",
+     "fit-check.html"
+    ],
+    [
+     "Choosing ERP in the UAE",
+     "guide-uae.html"
+    ],
+    [
+     "Choosing ERP in Saudi Arabia",
+     "guide-saudi.html"
+    ],
+    [
+     "VAT calculator",
+     "vat-calculator.html"
+    ],
+    [
+     "Blog",
+     "blog.html"
+    ]
+   ]
+  ]
+ ],
+ "foot": [
+  {
+   "label": "Build with us",
+   "items": [
+    [
+     "What we do",
+     "services.html"
+    ],
+    [
+     "Setup and launch",
+     "setup-and-launch.html"
+    ],
+    [
+     "Data move",
+     "data-move.html"
+    ],
+    [
+     "Hosting and care",
+     "hosting-and-care.html"
+    ],
+    [
+     "Tailoring",
+     "tailoring.html"
+    ]
+   ]
+  },
+  {
+   "label": "Learn",
+   "items": [
+    [
+     "Guides",
+     "guides.html"
+    ],
+    [
+     "E-invoicing",
+     "e-invoicing.html"
+    ],
+    [
+     "Process maps",
+     "process-maps.html"
+    ],
+    [
+     "Fit check",
+     "fit-check.html"
+    ],
+    [
+     "Blog",
+     "blog.html"
+    ]
+   ]
+  },
+  {
+   "label": "Molabs",
+   "items": [
+    [
+     "About",
+     "about.html"
+    ],
+    [
+     "ERP across the Gulf",
+     "gulf.html"
+    ],
+    [
+     "Partnership",
+     "partners.html"
+    ],
+    [
+     "Careers",
+     "careers.html"
+    ],
+    [
+     "Contact",
+     "contact.html"
+    ]
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "Services",
+   "href": "services.html",
+   "items": [
+    [
+     "What we do",
+     "The services, side by side",
+     "services.html"
+    ],
+    [
+     "How an order flows",
+     "One order, followed through the business",
+     "how-an-order-flows.html"
+    ],
+    [
+     "Setup and launch",
+     "Set up around how you work",
+     "setup-and-launch.html"
+    ],
+    [
+     "Tailoring",
+     "Forms, workflows and reports",
+     "tailoring.html"
+    ],
+    [
+     "Data move",
+     "Move your data across safely",
+     "data-move.html"
+    ],
+    [
+     "Hosting and care",
+     "We host, back up and monitor",
+     "hosting-and-care.html"
+    ],
+    [
+     "ERPNext review",
+     "Review an ERPNext you already run",
+     "erpnext-review.html"
+    ],
+    [
+     "AI on your data",
+     "Work on your own ERPNext data",
+     "ai-on-your-data.html"
+    ],
+    [
+     "Pricing",
+     "Fixed setup from AED or SAR 25,000",
+     "pricing.html"
+    ],
+    [
+     "Why open source",
+     "No licence per user",
+     "why-open-source.html"
+    ]
+   ]
+  },
+  {
+   "label": "Industries",
+   "href": "industries.html",
+   "items": [
+    [
+     "Trading",
+     "Purchasing, stock and pricing in one place.",
+     "industry-trading.html"
+    ],
+    [
+     "Distribution",
+     "Multi-warehouse stock, routes and delivery.",
+     "industry-distribution.html"
+    ],
+    [
+     "Wholesale and retail",
+     "Several outlets, point of sale and stock.",
+     "industry-wholesale-retail.html"
+    ],
+    [
+     "Manufacturing",
+     "Bills of materials, production planning and costing.",
+     "industry-manufacturing.html"
+    ],
+    [
+     "Construction",
+     "Project budgets, procurement and job costing.",
+     "industry-construction.html"
+    ],
+    [
+     "Engineering",
+     "Projects, timesheets and subcontractor costs.",
+     "industry-engineering.html"
+    ],
+    [
+     "Oil and gas",
+     "Procurement, assets and project reporting.",
+     "industry-oil-gas.html"
+    ],
+    [
+     "Food",
+     "Recipes, batches and expiry dates.",
+     "industry-food.html"
+    ],
+    [
+     "FMCG",
+     "Fast-moving stock, batches and distributor sales.",
+     "industry-fmcg.html"
+    ],
+    [
+     "Facilities management",
+     "Contracts, maintenance visits and billing.",
+     "industry-facilities-management.html"
+    ],
+    [
+     "Education",
+     "Fees, admissions and staff records.",
+     "industry-education.html"
+    ]
+   ]
+  },
+  {
+   "label": "Guides",
+   "href": "guides.html",
+   "items": [
+    [
+     "Guides",
+     "What an ERP does to a working day",
+     "guides.html"
+    ],
+    [
+     "E-invoicing",
+     "UAE and Saudi Arabia, in plain words",
+     "e-invoicing.html"
+    ],
+    [
+     "Process maps",
+     "Order, purchase and production, step by step",
+     "process-maps.html"
+    ],
+    [
+     "Fit check",
+     "Six questions, a score and what to do first",
+     "fit-check.html"
+    ],
+    [
+     "Choosing ERP in the UAE",
+     "What to ask and what to compare",
+     "guide-uae.html"
+    ],
+    [
+     "Choosing ERP in Saudi Arabia",
+     "The same questions, with ZATCA in mind",
+     "guide-saudi.html"
+    ],
+    [
+     "VAT calculator",
+     "Add or remove VAT",
+     "vat-calculator.html"
+    ],
+    [
+     "Blog",
+     "Practical notes on costs, moves and compliance",
+     "blog.html"
+    ]
+   ]
+  },
+  {
+   "label": "Molabs",
+   "href": "about.html",
+   "items": [
+    [
+     "About us",
+     "Who we are and why Molabs exists",
+     "about.html"
+    ],
+    [
+     "Our ERPNext partnership",
+     "Where we stand with Frappe",
+     "partners.html"
+    ],
+    [
+     "Customer stories",
+     "How a move goes",
+     "stories.html"
+    ],
+    [
+     "ERP across the Gulf",
+     "UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman",
+     "gulf.html"
+    ],
+    [
+     "Careers",
+     "Join the team",
+     "careers.html"
+    ],
+    [
+     "Contact",
+     "Send your user count",
+     "contact.html"
+    ]
+   ]
+  }
+ ]
+}
