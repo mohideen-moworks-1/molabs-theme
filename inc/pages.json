@@ -5343,6 +5343,140 @@
    }
   ]
  },
+ "guide-uae-wps-sif.html": {
+  "file": "guide-uae-wps-sif.html",
+  "title": "ERPNext WPS and SIF Payroll Files for the UAE | Molabs",
+  "desc": "How UAE employers pay salaries through WPS, and how Molabs sets up ERPNext payroll to produce the SIF file your bank asks for.",
+  "cls": "",
+  "sections": [
+   {
+    "t": "hero",
+    "args": [
+     "ERPNext payroll that produces your UAE WPS salary file",
+     "UAE employers pay salaries through the Wage Protection System (WPS). We set up ERPNext payroll so the salary file your bank asks for comes out of the same run that creates the payslips.",
+     "Guides / UAE payroll",
+     [
+      [
+       "Send my user count",
+       "#send",
+       "ink"
+      ],
+      [
+       "See pricing",
+       "pricing.html",
+       "grey"
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "split",
+    "args": [
+     "What WPS asks of you",
+     "One salary run, one file, one record",
+     "WPS is the electronic route for paying salaries in the UAE. Employers submit a salary information file, called a SIF, through their bank or exchange house. Each bank or exchange house sets the exact file layout, so we confirm yours before we build anything.",
+     [
+      "Employee records carry the details the file needs",
+      "Payroll runs once a month, with approvals",
+      "The salary file is produced from the approved run, not retyped"
+     ],
+     {
+      "t": "vis_table",
+      "args": [
+       "Fields a salary file typically draws on",
+       [
+        "Field",
+        "Where it lives in ERPNext"
+       ],
+       [
+        [
+         "Employee ID and name",
+         "Employee record"
+        ],
+        [
+         "Bank and account",
+         "Employee bank details"
+        ],
+        [
+         "Salary for the period",
+         "Salary slip"
+        ],
+        [
+         "Pay period",
+         "Payroll entry"
+        ]
+       ],
+       "Layout depends on your bank, confirmed before build"
+      ],
+      "kw": {}
+     }
+    ],
+    "kw": {}
+   },
+   {
+    "t": "cards",
+    "args": [
+     "How we set it up",
+     [
+      [
+       "users",
+       "Clean employee records",
+       "We check that every employee has the identity and bank details the file needs, so errors surface before pay day and not after."
+      ],
+      [
+       "clock",
+       "Payroll with approvals",
+       "Salary structures, attendance, leave and deductions feed one monthly payroll run that a manager approves."
+      ],
+      [
+       "shield",
+       "Your bank’s file layout",
+       "We take the layout from your bank or exchange house and build the export to match. This is scoped as a customisation and quoted in your fixed setup price."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "faq",
+    "args": [
+     [
+      [
+       "Does ERPNext produce a WPS SIF file by itself?",
+       "We build the export to match your bank or exchange house layout as part of payroll set-up. We confirm the layout with you before we quote."
+      ],
+      [
+       "Which file layout do you use?",
+       "The one your bank or exchange house requires. Layouts differ, so we ask for a sample first."
+      ],
+      [
+       "Who submits the file?",
+       "Your team submits it through your bank or exchange house as you do today. We do not submit anything on your behalf."
+      ],
+      [
+       "Can we check the rules ourselves?",
+       "Yes. Check current requirements with the Ministry of Human Resources and Emiratisation and with your bank before you rely on any summary, including ours."
+      ],
+      [
+       "What does it cost?",
+       "Setup is a fixed price from AED 25,000 after we hear your user count and scope, then one yearly fee. There are no per-user licence fees."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Related</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"erp-uae.html\"><b>ERPNext in the UAE</b><span>Setup, hosting and support</span></a></li><li><a href=\"services.html\"><b>ERPNext services</b><span>Everything we do</span></a></li><li><a href=\"tailoring.html\"><b>Tailoring</b><span>Fields, workflows and print formats</span></a></li><li><a href=\"pricing.html\"><b>Pricing</b><span>Fixed setup, one yearly fee</span></a></li></ul>\n  </section>"
+   },
+   {
+    "t": "cta",
+    "args": [],
+    "kw": {}
+   }
+  ]
+ },
  "components.html": {
   "file": "components.html",
   "title": "Components",

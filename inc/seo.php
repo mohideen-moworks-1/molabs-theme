@@ -111,7 +111,7 @@ add_action('template_redirect', function () {
     echo "## Services\n";  foreach (['services', 'setup-and-launch', 'tailoring', 'data-move', 'hosting-and-care', 'erpnext-review', 'ai-on-your-data', 'pricing', 'why-open-source'] as $s) echo $line($s);
     echo "\n## Countries\n"; foreach (array_keys(mm_regions()) as $s) echo $line($s);
     echo $line('gulf');
-    echo "\n## Guides\n"; foreach (['e-invoicing', 'guide-uae', 'guide-saudi', 'process-maps', 'fit-check', 'vat-calculator', 'blog'] as $s) echo $line($s);
+    echo "\n## Guides\n"; foreach (['e-invoicing', 'guide-uae', 'guide-uae-wps-sif', 'guide-saudi', 'process-maps', 'fit-check', 'vat-calculator', 'blog'] as $s) echo $line($s);
     echo "\n## Company\n"; foreach (['about', 'contact', 'stories'] as $s) echo $line($s);
     exit;
 }, 0);
