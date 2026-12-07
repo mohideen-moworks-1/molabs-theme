@@ -6,7 +6,7 @@ if (!defined('ABSPATH')) exit;
 
 add_filter('pre_get_document_title', function ($t) { $p = mm_current_page(); return $p ? html_entity_decode($p['title'], ENT_QUOTES) : $t; });
 
-function mm_noindex() { return ['components', 'career-role', 'soon', 'partners', 'privacy']; }
+function mm_noindex() { return ['components', 'career-role', 'soon', 'partners']; }
 function mm_page_url($slug) { return home_url($slug === 'home' ? '/' : '/' . $slug . '/'); }
 function mm_plain($s) { return trim(html_entity_decode(wp_strip_all_tags((string) $s), ENT_QUOTES)); }
 
