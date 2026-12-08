@@ -29,4 +29,5 @@ if ($home_id) update_option('page_on_front', $home_id);
 update_option('blogname', 'Molabs');
 update_option('blogdescription', 'Managed ERPNext for the UAE, Saudi Arabia and the wider Gulf');
 global $wp_rewrite; $wp_rewrite->set_permalink_structure('/%postname%/'); $wp_rewrite->flush_rules(true);
+foreach (['components', 'career-role'] as $dead) { $o = get_page_by_path($dead); if ($o) { wp_delete_post($o->ID, true); $removed++; } }
 echo "pages created: $made, already there: $kept, renamed: $renamed, removed: $removed, home id: $home_id\n";

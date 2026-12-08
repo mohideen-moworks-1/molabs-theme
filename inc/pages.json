@@ -140,7 +140,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -314,7 +314,7 @@
      [
       "Hosting, backups and monitoring",
       "Updates scheduled with you",
-      "Support hours: <span class=\"fill\">to confirm</span>"
+      "Support hours: agreed with you before you sign"
      ],
      {
       "t": "vis_kv",
@@ -351,7 +351,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -359,7 +359,7 @@
       ],
       [
        "How long does an implementation take?",
-       "It depends on the modules and the data. The written quote carries a date. <span class=\"fill\">typical range to confirm</span>"
+       "It depends on the modules and the data. The written quote carries a date."
       ],
       [
        "Who enters our data?",
@@ -524,7 +524,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -650,7 +650,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -658,7 +658,7 @@
       ],
       [
        "Can we keep our old history?",
-       "It depends on the source system. The quote states what moves. <span class=\"fill\">policy to confirm</span>"
+       "It depends on the source system. The quote states what moves."
       ]
      ]
     ],
@@ -710,12 +710,12 @@
       [
        "server",
        "Hosting",
-       "Your site on managed infrastructure. Provider and region: <span class=\"fill\">to confirm</span>."
+       "Your site on managed infrastructure. Provider and region: agreed with you before you sign."
       ],
       [
        "shield",
        "Backups",
-       "Regular backups kept away from the live server. Frequency and retention: <span class=\"fill\">to confirm</span>."
+       "Regular backups kept away from the live server. Frequency and retention: agreed with you before you sign."
       ],
       [
        "clock",
@@ -733,7 +733,7 @@
      "Choose a region that suits your rules",
      "Some companies must keep data inside the UAE or Saudi Arabia. We confirm the hosting region in writing before you sign.",
      [
-      "Region options: <span class=\"fill\">to confirm</span>",
+      "Region options: agreed with you before you sign",
       "Access limited to named people",
       "Export your data at any time"
      ],
@@ -744,15 +744,15 @@
        [
         [
          "Provider",
-         "<span class=\"fill\">to confirm</span>"
+         "Agreed before you sign"
         ],
         [
          "Region",
-         "<span class=\"fill\">to confirm</span>"
+         "Agreed before you sign"
         ],
         [
          "Backups",
-         "<span class=\"fill\">to confirm</span>"
+         "Agreed before you sign"
         ]
        ],
        "Draft"
@@ -868,7 +868,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -899,7 +899,7 @@
     "t": "hero",
     "args": [
      "AI does the typing. A person approves.",
-     "Three jobs AI does well inside ERPNext. Scope and pricing: <span class=\"fill\">draft, to confirm</span>.",
+     "Three jobs AI does well inside ERPNext. Scope and pricing depend on your data and are quoted per project.",
      "ERPNext / AI",
      [
       [
@@ -1015,7 +1015,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1065,7 +1065,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Two prices, both fixed</h2><p>One setup fee, then one yearly fee. Prices are shown from, and the written quote is final.</p></div>\n    <div class=\"price-grid\">\n      <article class=\"price rise\"><span class=\"price__tag\">Once</span><h3>Setup</h3><p class=\"price__big\"><span data-cur-label>AED</span> 25,000</p><p class=\"price__small\">from, per project</p><ul class=\"ticks\"><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>The modules you choose</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Data import and testing</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Training for your team</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>A fixed quote in writing</li></ul></article>\n      <article class=\"price rise price--dark\"><span class=\"price__tag\">Every year</span><h3>Managed ERPNext</h3><p class=\"price__big\"><span data-cur-label>AED</span> 15,000</p><p class=\"price__small\">from, per year <span class=\"fill\">to confirm</span></p><ul class=\"ticks\"><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Hosting, backups and monitoring</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Updates and support</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>No per-user fees</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Leave any time with your data</li></ul></article>\n    </div>\n    <div class=\"offerline\" style=\"margin-block-start:28px\"><span>Show prices in</span>\n      <fieldset class=\"seg\" data-cur-seg><legend>Currency</legend>\n        <input type=\"radio\" name=\"cur-pr\" id=\"cur-pr-aed\" value=\"AED\" checked><label for=\"cur-pr-aed\">AED</label>\n        <input type=\"radio\" name=\"cur-pr\" id=\"cur-pr-sar\" value=\"SAR\"><label for=\"cur-pr-sar\">SAR</label>\n      </fieldset></div>\n  </section>"
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Two prices, both fixed</h2><p>One setup fee, then one yearly fee. Prices are shown from, and the written quote is final.</p></div>\n    <div class=\"price-grid\">\n      <article class=\"price rise\"><span class=\"price__tag\">Once</span><h3>Setup</h3><p class=\"price__big\"><span data-cur-label>AED</span> 25,000</p><p class=\"price__small\">from, per project</p><ul class=\"ticks\"><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>The modules you choose</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Data import and testing</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Training for your team</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>A fixed quote in writing</li></ul></article>\n      <article class=\"price rise price--dark\"><span class=\"price__tag\">Every year</span><h3>Managed ERPNext</h3><p class=\"price__big\"><span data-cur-label>AED</span> 15,000</p><p class=\"price__small\">from, per year, negotiable</p><ul class=\"ticks\"><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Hosting, backups and monitoring</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Updates and support</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>No per-user fees</li><li><span class=\"tick\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-check\"/></svg></span>Leave any time with your data</li></ul></article>\n    </div>\n    <div class=\"offerline\" style=\"margin-block-start:28px\"><span>Show prices in</span>\n      <fieldset class=\"seg\" data-cur-seg><legend>Currency</legend>\n        <input type=\"radio\" name=\"cur-pr\" id=\"cur-pr-aed\" value=\"AED\" checked><label for=\"cur-pr-aed\">AED</label>\n        <input type=\"radio\" name=\"cur-pr\" id=\"cur-pr-sar\" value=\"SAR\"><label for=\"cur-pr-sar\">SAR</label>\n      </fieldset></div>\n  </section>"
    },
    {
     "t": "cards",
@@ -1111,7 +1111,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1191,7 +1191,7 @@
       [
        "users",
        "A large community",
-       "Documentation, forum and source code are public. <span class=\"fill\">figures to verify</span>"
+       "Documentation, forum and source code are public."
       ]
      ]
     ],
@@ -1266,7 +1266,7 @@
       ],
       [
        "What is Molabs’ relationship with Frappe?",
-       "See our partnership page. <span class=\"fill\">wording to confirm</span>"
+       "We are an independent consultancy that sets up, hosts and supports ERPNext. We do not claim any official status with Frappe."
       ]
      ]
     ],
@@ -1274,7 +1274,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Related</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"partners.html\"><b>Our ERPNext partnership</b><span>Where we stand with Frappe</span></a></li><li><a href=\"pricing.html\"><b>Pricing</b><span>Fixed setup from AED or SAR 25,000</span></a></li></ul>\n  </section>"
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Related</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"partners.html\"><b>Molabs and Frappe</b><span>Where we stand with Frappe</span></a></li><li><a href=\"pricing.html\"><b>Pricing</b><span>Fixed setup from AED or SAR 25,000</span></a></li></ul>\n  </section>"
    },
    {
     "t": "cta",
@@ -1430,7 +1430,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1500,7 +1500,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1607,11 +1607,11 @@
      [
       [
        "Does it work offline at the counter?",
-       "<span class=\"fill\">offline point-of-sale support to confirm</span>"
+       "It depends on the counter set-up. We confirm offline needs before we quote."
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1681,7 +1681,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1788,11 +1788,11 @@
      [
       [
        "Can we bill with retention?",
-       "ERPNext supports staged billing. Retention handling: <span class=\"fill\">set-up to confirm</span>."
+       "ERPNext supports staged billing. Retention is set up per contract and confirmed in the quote."
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1862,7 +1862,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -1973,7 +1973,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -2043,7 +2043,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -2154,7 +2154,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -2224,7 +2224,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -2331,11 +2331,11 @@
      [
       [
        "Is there an education module?",
-       "ERPNext has one. Our scope for it: <span class=\"fill\">to confirm</span>."
+       "ERPNext has one. Our scope depends on the institution and is confirmed in the quote."
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -2734,7 +2734,7 @@
      [
       [
        "Do I need to register for VAT?",
-       "It depends on your annual taxable turnover. Check the current threshold with the tax authority. <span class=\"fill\">link to authority to add</span>"
+       "It depends on your annual taxable turnover. Check the current threshold with the tax authority. Check with the <a class=\"inl\" href=\"https://tax.gov.ae\">UAE Federal Tax Authority</a> or <a class=\"inl\" href=\"https://zatca.gov.sa\">ZATCA in Saudi Arabia</a>."
       ],
       [
        "Are the rates fixed?",
@@ -2782,7 +2782,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\"><div class=\"filters\" role=\"group\" aria-label=\"Filter posts\" data-filters><button class=\"chip-f\" type=\"button\" aria-pressed=\"true\" data-f=\"all\">All</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Compliance\">Compliance</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Costing\">Costing</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Manufacturing\">Manufacturing</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Moving\">Moving</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Trading\">Trading</button></div><div class=\"post-grid\"><a class=\"post rise\" href=\"blog-per-user-erp-cost.html\" data-cat=\"Costing\"><div class=\"ph-img\">PLACEHOLDER</div><div class=\"post__b\"><small>Costing</small><h3>How to count three years of per-user ERP cost</h3><p>Licences, growth, hosting and the people who run it. A simple way to compare.</p></div></a><a class=\"post rise\" href=\"blog-tally-to-erpnext.html\" data-cat=\"Moving\"><div class=\"ph-img\">PLACEHOLDER</div><div class=\"post__b\"><small>Moving</small><h3>Moving from Tally to ERPNext: what to clean first</h3><p>Parties, items and balances. The order that saves rework.</p></div></a><a class=\"post rise\" href=\"blog-e-invoicing-data.html\" data-cat=\"Compliance\"><div class=\"ph-img\">PLACEHOLDER</div><div class=\"post__b\"><small>Compliance</small><h3>What e-invoicing asks of your ERP data</h3><p>Complete customer, item and tax data, before any provider is chosen.</p></div></a><a class=\"post rise\" href=\"blog-back-to-back-orders.html\" data-cat=\"Trading\"><div class=\"ph-img\">PLACEHOLDER</div><div class=\"post__b\"><small>Trading</small><h3>Back-to-back orders in a trading company</h3><p>Buy exactly what was sold, and see the margin before you ship.</p></div></a><a class=\"post rise\" href=\"blog-batch-costing.html\" data-cat=\"Manufacturing\"><div class=\"ph-img\">PLACEHOLDER</div><div class=\"post__b\"><small>Manufacturing</small><h3>How to cost a production batch</h3><p>Materials, labour, scrap and overhead in one number.</p></div></a><a class=\"post rise\" href=\"blog-fixed-vs-per-user.html\" data-cat=\"Costing\"><div class=\"ph-img\">PLACEHOLDER</div><div class=\"post__b\"><small>Costing</small><h3>Fixed price or per user: how to choose</h3><p>When each model wins, and what to ask a vendor.</p></div></a></div></section>"
+    "html": "  <section class=\"container gap-section\"><div class=\"filters\" role=\"group\" aria-label=\"Filter posts\" data-filters><button class=\"chip-f\" type=\"button\" aria-pressed=\"true\" data-f=\"all\">All</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Compliance\">Compliance</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Costing\">Costing</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Manufacturing\">Manufacturing</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Moving\">Moving</button><button class=\"chip-f\" type=\"button\" aria-pressed=\"false\" data-f=\"Trading\">Trading</button></div><div class=\"post-grid\"><a class=\"post rise\" href=\"blog-per-user-erp-cost.html\" data-cat=\"Costing\"><div class=\"ph-img\" aria-hidden=\"true\"><img src=\"assets/molabs-logo.png\" alt=\"\" width=\"122\" height=\"25\" style=\"opacity:.45\"></div><div class=\"post__b\"><small>Costing</small><h3>How to count three years of per-user ERP cost</h3><p>Licences, growth, hosting and the people who run it. A simple way to compare.</p></div></a><a class=\"post rise\" href=\"blog-tally-to-erpnext.html\" data-cat=\"Moving\"><div class=\"ph-img\" aria-hidden=\"true\"><img src=\"assets/molabs-logo.png\" alt=\"\" width=\"122\" height=\"25\" style=\"opacity:.45\"></div><div class=\"post__b\"><small>Moving</small><h3>Moving from Tally to ERPNext: what to clean first</h3><p>Parties, items and balances. The order that saves rework.</p></div></a><a class=\"post rise\" href=\"blog-e-invoicing-data.html\" data-cat=\"Compliance\"><div class=\"ph-img\" aria-hidden=\"true\"><img src=\"assets/molabs-logo.png\" alt=\"\" width=\"122\" height=\"25\" style=\"opacity:.45\"></div><div class=\"post__b\"><small>Compliance</small><h3>What e-invoicing asks of your ERP data</h3><p>Complete customer, item and tax data, before any provider is chosen.</p></div></a><a class=\"post rise\" href=\"blog-back-to-back-orders.html\" data-cat=\"Trading\"><div class=\"ph-img\" aria-hidden=\"true\"><img src=\"assets/molabs-logo.png\" alt=\"\" width=\"122\" height=\"25\" style=\"opacity:.45\"></div><div class=\"post__b\"><small>Trading</small><h3>Back-to-back orders in a trading company</h3><p>Buy exactly what was sold, and see the margin before you ship.</p></div></a><a class=\"post rise\" href=\"blog-batch-costing.html\" data-cat=\"Manufacturing\"><div class=\"ph-img\" aria-hidden=\"true\"><img src=\"assets/molabs-logo.png\" alt=\"\" width=\"122\" height=\"25\" style=\"opacity:.45\"></div><div class=\"post__b\"><small>Manufacturing</small><h3>How to cost a production batch</h3><p>Materials, labour, scrap and overhead in one number.</p></div></a><a class=\"post rise\" href=\"blog-fixed-vs-per-user.html\" data-cat=\"Costing\"><div class=\"ph-img\" aria-hidden=\"true\"><img src=\"assets/molabs-logo.png\" alt=\"\" width=\"122\" height=\"25\" style=\"opacity:.45\"></div><div class=\"post__b\"><small>Costing</small><h3>Fixed price or per user: how to choose</h3><p>When each model wins, and what to ask a vendor.</p></div></a></div></section>"
    },
    {
     "t": "cta",
@@ -2799,11 +2799,11 @@
   "sections": [
    {
     "t": "html",
-    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Costing</small><h1>How to count three years of per-user ERP cost</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Licences, growth, hosting and the people who run it. A simple way to compare.</p><p class=\"muted\" style=\"margin-block-start:20px\"><span class=\"fill\">author and date</span></p></section>"
+    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Costing</small><h1>How to count three years of per-user ERP cost</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Licences, growth, hosting and the people who run it. A simple way to compare.</p><p class=\"muted\" style=\"margin-block-start:20px\">By Sal · 7 December 2026</p></section>"
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Start with the licence line</h2><p>Take the monthly price per user and multiply by the people who will use the system. Then add the people you expect to hire. Do it for three years, not one.</p><h2>Add what the licence does not include</h2><p>Hosting, backups, extra modules and support are often separate. List them next to the licence so the comparison is fair.</p><h2>Compare with a fixed price</h2><p>A fixed setup fee plus one yearly fee does not move when you hire. Put both totals on one page. If the per-user total is not clearly higher, a fixed price may not be the better deal, and we will say so.</p><p><span class=\"fill\">Draft article: to be written and reviewed before publishing</span></p></article></section>"
+    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Start with the licence line</h2><p>Take the monthly price per user and multiply by the people who will use the system. Then add the people you expect to hire. Do it for three years, not one.</p><h2>Add what the licence does not include</h2><p>Hosting, backups, extra modules and support are often separate. List them next to the licence so the comparison is fair.</p><h2>Compare with a fixed price</h2><p>A fixed setup fee plus one yearly fee does not move when you hire. Put both totals on one page. If the per-user total is not clearly higher, a fixed price may not be the better deal, and we will say so.</p></article></section>"
    },
    {
     "t": "band",
@@ -2834,11 +2834,11 @@
   "sections": [
    {
     "t": "html",
-    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Moving</small><h1>Moving from Tally to ERPNext: what to clean first</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Parties, items and balances. The order that saves rework.</p><p class=\"muted\" style=\"margin-block-start:20px\"><span class=\"fill\">author and date</span></p></section>"
+    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Moving</small><h1>Moving from Tally to ERPNext: what to clean first</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Parties, items and balances. The order that saves rework.</p><p class=\"muted\" style=\"margin-block-start:20px\">By Sal · 7 December 2026</p></section>"
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Clean parties first</h2><p>Merge duplicate customers and suppliers. Every later step depends on them.</p><h2>Then items</h2><p>Agree one item list, one unit of measure and one naming rule.</p><h2>Then balances</h2><p>Match opening balances to your last closed period and keep the reconciliation.</p><p><span class=\"fill\">Draft article: to be written and reviewed before publishing</span></p></article></section>"
+    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Clean parties first</h2><p>Merge duplicate customers and suppliers. Every later step depends on them.</p><h2>Then items</h2><p>Agree one item list, one unit of measure and one naming rule.</p><h2>Then balances</h2><p>Match opening balances to your last closed period and keep the reconciliation.</p></article></section>"
    },
    {
     "t": "band",
@@ -2869,11 +2869,11 @@
   "sections": [
    {
     "t": "html",
-    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Compliance</small><h1>What e-invoicing asks of your ERP data</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Complete customer, item and tax data, before any provider is chosen.</p><p class=\"muted\" style=\"margin-block-start:20px\"><span class=\"fill\">author and date</span></p></section>"
+    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Compliance</small><h1>What e-invoicing asks of your ERP data</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Complete customer, item and tax data, before any provider is chosen.</p><p class=\"muted\" style=\"margin-block-start:20px\">By Sal · 7 December 2026</p></section>"
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>The rules ask for complete data</h2><p>Invoices need full customer details, item descriptions and tax treatment. Gaps in your master data become rejected invoices.</p><h2>Check your master data now</h2><p>Look for missing tax numbers, inconsistent item names and invoices with the wrong tax code.</p><h2>Choose a provider after that</h2><p>UAE businesses under AED 50 million pick a provider by 31 March 2027 and go live by 1 July 2027. <span class=\"fill\">verify dates before publishing</span></p><p><span class=\"fill\">Draft article: to be written and reviewed before publishing</span></p></article></section>"
+    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>The rules ask for complete data</h2><p>Invoices need full customer details, item descriptions and tax treatment. Gaps in your master data become rejected invoices.</p><h2>Check your master data now</h2><p>Look for missing tax numbers, inconsistent item names and invoices with the wrong tax code.</p><h2>Choose a provider after that</h2><p>In the UAE, businesses with revenue of AED 50 million or more go live from 1 January 2027. Smaller businesses appoint a provider by 31 March 2027 and go live from 1 July 2027. Check the Ministry of Finance for the current timetable.</p></article></section>"
    },
    {
     "t": "band",
@@ -2904,11 +2904,11 @@
   "sections": [
    {
     "t": "html",
-    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Trading</small><h1>Back-to-back orders in a trading company</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Buy exactly what was sold, and see the margin before you ship.</p><p class=\"muted\" style=\"margin-block-start:20px\"><span class=\"fill\">author and date</span></p></section>"
+    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Trading</small><h1>Back-to-back orders in a trading company</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Buy exactly what was sold, and see the margin before you ship.</p><p class=\"muted\" style=\"margin-block-start:20px\">By Sal · 7 December 2026</p></section>"
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Link the sale to the purchase</h2><p>A confirmed customer order can raise the supplier order, so what you buy is what you sold.</p><h2>See margin before shipping</h2><p>With landed cost on the purchase, the margin on the sale is known when you quote.</p><h2>Close the loop</h2><p>Delivery, supplier bill and customer invoice share one chain, so nothing is left open.</p><p><span class=\"fill\">Draft article: to be written and reviewed before publishing</span></p></article></section>"
+    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Link the sale to the purchase</h2><p>A confirmed customer order can raise the supplier order, so what you buy is what you sold.</p><h2>See margin before shipping</h2><p>With landed cost on the purchase, the margin on the sale is known when you quote.</p><h2>Close the loop</h2><p>Delivery, supplier bill and customer invoice share one chain, so nothing is left open.</p></article></section>"
    },
    {
     "t": "band",
@@ -2939,11 +2939,11 @@
   "sections": [
    {
     "t": "html",
-    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Manufacturing</small><h1>How to cost a production batch</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Materials, labour, scrap and overhead in one number.</p><p class=\"muted\" style=\"margin-block-start:20px\"><span class=\"fill\">author and date</span></p></section>"
+    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Manufacturing</small><h1>How to cost a production batch</h1><p class=\"hero__lead\" style=\"margin-inline:0\">Materials, labour, scrap and overhead in one number.</p><p class=\"muted\" style=\"margin-block-start:20px\">By Sal · 7 December 2026</p></section>"
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Start with the bill of materials</h2><p>One recipe per product, with expected yield.</p><h2>Record what actually happens</h2><p>Issue real quantities, record scrap and labour.</p><h2>Roll it up</h2><p>The difference between expected and actual is where improvement starts.</p><p><span class=\"fill\">Draft article: to be written and reviewed before publishing</span></p></article></section>"
+    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>Start with the bill of materials</h2><p>One recipe per product, with expected yield.</p><h2>Record what actually happens</h2><p>Issue real quantities, record scrap and labour.</p><h2>Roll it up</h2><p>The difference between expected and actual is where improvement starts.</p></article></section>"
    },
    {
     "t": "band",
@@ -2974,11 +2974,11 @@
   "sections": [
    {
     "t": "html",
-    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Costing</small><h1>Fixed price or per user: how to choose</h1><p class=\"hero__lead\" style=\"margin-inline:0\">When each model wins, and what to ask a vendor.</p><p class=\"muted\" style=\"margin-block-start:20px\"><span class=\"fill\">author and date</span></p></section>"
+    "html": "  <section class=\"container art-head\"><a class=\"crumb-link\" href=\"blog.html\"><svg class=\"ico flip\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg> Blog</a><small class=\"muted\">Costing</small><h1>Fixed price or per user: how to choose</h1><p class=\"hero__lead\" style=\"margin-inline:0\">When each model wins, and what to ask a vendor.</p><p class=\"muted\" style=\"margin-block-start:20px\">By Sal · 7 December 2026</p></section>"
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>When per user is fine</h2><p>Small teams that will not grow. The licence is small and support is included.</p><h2>When fixed wins</h2><p>Teams that are growing, or that need several modules. The gap widens every year.</p><h2>What to ask any vendor</h2><p>What happens to the price when we add a user, a module, or a company?</p><p><span class=\"fill\">Draft article: to be written and reviewed before publishing</span></p></article></section>"
+    "html": "  <section class=\"container gap-section\" style=\"margin-block-start:56px\"><article class=\"prose rise\"><h2>When per user is fine</h2><p>Small teams that will not grow. The licence is small and support is included.</p><h2>When fixed wins</h2><p>Teams that are growing, or that need several modules. The gap widens every year.</p><h2>What to ask any vendor</h2><p>What happens to the price when we add a user, a module, or a company?</p></article></section>"
    },
    {
     "t": "band",
@@ -4718,7 +4718,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\"><div class=\"head rise\"><h2>We’re hiring</h2></div><div class=\"roles\"><a class=\"role rise\" href=\"career-role.html\"><b>Sales executive</b><span class=\"muted\">Sales</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"role rise\" href=\"career-role.html\"><b>ERPNext consultant</b><span class=\"muted\">Delivery</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"role rise\" href=\"career-role.html\"><b>Python developer</b><span class=\"muted\">Engineering</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div><p class=\"muted\" style=\"margin-block-start:14px;font-size:.875rem\"><span class=\"fill\">placeholder roles, to confirm</span></p></section>"
+    "html": "  <section class=\"container gap-section\"><div class=\"head rise\"><h2>We’re hiring</h2></div><div class=\"roles\"><a class=\"role rise\" href=\"career-sdr-gulf.html\"><b>Sales development representative, Gulf</b><span class=\"muted\">Sales &middot; Chennai or Dammam</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"role rise\" href=\"career-sdr-global.html\"><b>Sales development representative, India and rest of world</b><span class=\"muted\">Sales &middot; Chennai</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"role rise\" href=\"career-sales-executive.html\"><b>Sales executive</b><span class=\"muted\">Sales &middot; Chennai or Dammam</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"role rise\" href=\"career-erpnext-consultant.html\"><b>ERPNext consultant</b><span class=\"muted\">Delivery &middot; Chennai or Dammam</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"role rise\" href=\"career-python-developer.html\"><b>Python developer</b><span class=\"muted\">Engineering &middot; Chennai</span><span class=\"go\">View role <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div></section>"
    },
    {
     "t": "cta",
@@ -4730,18 +4730,25 @@
    }
   ]
  },
- "career-role.html": {
-  "file": "career-role.html",
-  "title": "Role template | Molabs",
-  "desc": "Template for a role.",
+ "career-sdr-gulf.html": {
+  "file": "career-sdr-gulf.html",
+  "title": "Sales development representative, Gulf | Careers at Molabs",
+  "desc": "Open conversations with finance and operations leaders at trading, contracting and manufacturing companies in the UAE and Saudi Arabia.",
   "cls": "",
   "sections": [
    {
     "t": "hero",
     "args": [
-     "<span class=\"fill\">Role title</span>",
-     "<span class=\"fill\">team and location</span>",
-     "Careers / Role"
+     "Sales development representative, Gulf",
+     "Sales team, Chennai or Dammam. Open conversations with finance and operations leaders at trading, contracting and manufacturing companies in the UAE and Saudi Arabia.",
+     "Careers / Role",
+     [
+      [
+       "Apply by email",
+       "mailto:hello@trymolabs.cloud?subject=Sales%20development%20representative,%20Gulf",
+       "ink"
+      ]
+     ]
     ],
     "kw": {}
    },
@@ -4751,12 +4758,16 @@
      "What you will do",
      [
       [
-       "<span class=\"fill\">responsibility</span>",
-       "<span class=\"fill\">detail</span>"
+       "Find the right companies",
+       "Build and keep a list of mid-size Gulf companies that still run on Excel, Tally or an ERP that charges per user."
       ],
       [
-       "<span class=\"fill\">responsibility</span>",
-       "<span class=\"fill\">detail</span>"
+       "Start conversations",
+       "Reach out by email, LinkedIn and phone with a short, specific message, and follow up politely."
+      ],
+      [
+       "Hand over warm leads",
+       "Book discovery calls for the sales team and record what you learned in the CRM."
       ]
      ]
     ],
@@ -4764,7 +4775,255 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>More openings</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"career-role.html\"><b>Sales executive</b><span>Sales</span></a></li><li><a href=\"career-role.html\"><b>ERPNext consultant</b><span>Delivery</span></a></li><li><a href=\"career-role.html\"><b>Python developer</b><span>Engineering</span></a></li></ul>\n  </section>"
+    "html": "  <section class=\"container gap-section\"><div class=\"prose rise\"><h2>What we look for</h2><ul><li>Clear written and spoken English; Arabic is a plus</li><li>Comfort with cold outreach and with being told no</li><li>Interest in business software and how companies run</li></ul></div></section>"
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>More openings</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"career-sdr-global.html\"><b>Sales development representative, India and rest of world</b><span>Sales / Chennai</span></a></li><li><a href=\"career-sales-executive.html\"><b>Sales executive</b><span>Sales / Chennai or Dammam</span></a></li><li><a href=\"career-erpnext-consultant.html\"><b>ERPNext consultant</b><span>Delivery / Chennai or Dammam</span></a></li></ul>\n  </section>"
+   },
+   {
+    "t": "cta",
+    "args": [
+     "Like solving business problems?",
+     "Send your CV and a few lines about why."
+    ],
+    "kw": {}
+   }
+  ]
+ },
+ "career-sdr-global.html": {
+  "file": "career-sdr-global.html",
+  "title": "Sales development representative, India and rest of world | Careers at Molabs",
+  "desc": "Open conversations with companies in India, the US, the UK, Australia and Singapore that need ERPNext set up and looked after.",
+  "cls": "",
+  "sections": [
+   {
+    "t": "hero",
+    "args": [
+     "Sales development representative, India and rest of world",
+     "Sales team, Chennai. Open conversations with companies in India, the US, the UK, Australia and Singapore that need ERPNext set up and looked after.",
+     "Careers / Role",
+     [
+      [
+       "Apply by email",
+       "mailto:hello@trymolabs.cloud?subject=Sales%20development%20representative,%20India%20and%20rest%20of%20world",
+       "ink"
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "steps",
+    "args": [
+     "What you will do",
+     [
+      [
+       "Research companies",
+       "Find companies whose size and tools suggest ERPNext is a fit, and learn what they use today."
+      ],
+      [
+       "Start conversations",
+       "Reach out by email, LinkedIn and phone, adjusting your message to each country and industry."
+      ],
+      [
+       "Hand over warm leads",
+       "Book discovery calls for the sales team and keep the CRM accurate."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\"><div class=\"prose rise\"><h2>What we look for</h2><ul><li>Clear written and spoken English</li><li>Comfort with cold outreach and with being told no</li><li>Willingness to work across time zones</li></ul></div></section>"
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>More openings</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"career-sdr-gulf.html\"><b>Sales development representative, Gulf</b><span>Sales / Chennai or Dammam</span></a></li><li><a href=\"career-sales-executive.html\"><b>Sales executive</b><span>Sales / Chennai or Dammam</span></a></li><li><a href=\"career-erpnext-consultant.html\"><b>ERPNext consultant</b><span>Delivery / Chennai or Dammam</span></a></li></ul>\n  </section>"
+   },
+   {
+    "t": "cta",
+    "args": [
+     "Like solving business problems?",
+     "Send your CV and a few lines about why."
+    ],
+    "kw": {}
+   }
+  ]
+ },
+ "career-sales-executive.html": {
+  "file": "career-sales-executive.html",
+  "title": "Sales executive | Careers at Molabs",
+  "desc": "Run discovery calls, prepare fixed-price proposals and close ERPNext projects with Gulf companies.",
+  "cls": "",
+  "sections": [
+   {
+    "t": "hero",
+    "args": [
+     "Sales executive",
+     "Sales team, Chennai or Dammam. Run discovery calls, prepare fixed-price proposals and close ERPNext projects with Gulf companies.",
+     "Careers / Role",
+     [
+      [
+       "Apply by email",
+       "mailto:hello@trymolabs.cloud?subject=Sales%20executive",
+       "ink"
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "steps",
+    "args": [
+     "What you will do",
+     [
+      [
+       "Run discovery",
+       "Learn how a company sells, buys and stocks, and what is not working today."
+      ],
+      [
+       "Write the proposal",
+       "Turn the scope into a fixed price in AED or SAR, with the consultants."
+      ],
+      [
+       "Close and hand over",
+       "Win the project and hand it to delivery with a clear written scope."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\"><div class=\"prose rise\"><h2>What we look for</h2><ul><li>Experience selling business software or services</li><li>Comfort talking to owners and finance heads</li><li>Clear, honest communication</li></ul></div></section>"
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>More openings</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"career-sdr-gulf.html\"><b>Sales development representative, Gulf</b><span>Sales / Chennai or Dammam</span></a></li><li><a href=\"career-sdr-global.html\"><b>Sales development representative, India and rest of world</b><span>Sales / Chennai</span></a></li><li><a href=\"career-erpnext-consultant.html\"><b>ERPNext consultant</b><span>Delivery / Chennai or Dammam</span></a></li></ul>\n  </section>"
+   },
+   {
+    "t": "cta",
+    "args": [
+     "Like solving business problems?",
+     "Send your CV and a few lines about why."
+    ],
+    "kw": {}
+   }
+  ]
+ },
+ "career-erpnext-consultant.html": {
+  "file": "career-erpnext-consultant.html",
+  "title": "ERPNext consultant | Careers at Molabs",
+  "desc": "Lead ERPNext implementations from workshops to go-live for companies in the Gulf.",
+  "cls": "",
+  "sections": [
+   {
+    "t": "hero",
+    "args": [
+     "ERPNext consultant",
+     "Delivery team, Chennai or Dammam. Lead ERPNext implementations from workshops to go-live for companies in the Gulf.",
+     "Careers / Role",
+     [
+      [
+       "Apply by email",
+       "mailto:hello@trymolabs.cloud?subject=ERPNext%20consultant",
+       "ink"
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "steps",
+    "args": [
+     "What you will do",
+     [
+      [
+       "Run workshops",
+       "Map how the company works and decide which ERPNext modules to switch on."
+      ],
+      [
+       "Configure and migrate",
+       "Set up the system, load clean master data and reconcile opening balances."
+      ],
+      [
+       "Train and support",
+       "Train the team and stay close through the first month-end."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\"><div class=\"prose rise\"><h2>What we look for</h2><ul><li>Hands-on ERPNext or another ERP in finance, stock or projects</li><li>Understanding of accounting and VAT</li><li>Patience and clear writing</li></ul></div></section>"
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>More openings</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"career-sdr-gulf.html\"><b>Sales development representative, Gulf</b><span>Sales / Chennai or Dammam</span></a></li><li><a href=\"career-sdr-global.html\"><b>Sales development representative, India and rest of world</b><span>Sales / Chennai</span></a></li><li><a href=\"career-sales-executive.html\"><b>Sales executive</b><span>Sales / Chennai or Dammam</span></a></li></ul>\n  </section>"
+   },
+   {
+    "t": "cta",
+    "args": [
+     "Like solving business problems?",
+     "Send your CV and a few lines about why."
+    ],
+    "kw": {}
+   }
+  ]
+ },
+ "career-python-developer.html": {
+  "file": "career-python-developer.html",
+  "title": "Python developer | Careers at Molabs",
+  "desc": "Build the custom fields, workflows, reports and integrations our ERPNext projects need.",
+  "cls": "",
+  "sections": [
+   {
+    "t": "hero",
+    "args": [
+     "Python developer",
+     "Engineering team, Chennai. Build the custom fields, workflows, reports and integrations our ERPNext projects need.",
+     "Careers / Role",
+     [
+      [
+       "Apply by email",
+       "mailto:hello@trymolabs.cloud?subject=Python%20developer",
+       "ink"
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "steps",
+    "args": [
+     "What you will do",
+     [
+      [
+       "Customise ERPNext",
+       "Build with Frappe’s own tools so upgrades stay simple."
+      ],
+      [
+       "Build integrations",
+       "Connect ERPNext to banks, payment tools and other systems through their APIs."
+      ],
+      [
+       "Review and test",
+       "Review code, write tests and support releases."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\"><div class=\"prose rise\"><h2>What we look for</h2><ul><li>Solid Python; Frappe or ERPNext experience is a plus</li><li>Comfort with SQL and REST APIs</li><li>Care about clean, readable code</li></ul></div></section>"
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>More openings</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"career-sdr-gulf.html\"><b>Sales development representative, Gulf</b><span>Sales / Chennai or Dammam</span></a></li><li><a href=\"career-sdr-global.html\"><b>Sales development representative, India and rest of world</b><span>Sales / Chennai</span></a></li><li><a href=\"career-sales-executive.html\"><b>Sales executive</b><span>Sales / Chennai or Dammam</span></a></li></ul>\n  </section>"
    },
    {
     "t": "cta",
@@ -4802,7 +5061,7 @@
       "One painful problem at a time",
       "Commercial and open-source experience, across countries"
      ],
-     "<div class=\"ph-img\">PLACEHOLDER</div>"
+     "<div class=\"ph-img\" aria-hidden=\"true\"><img src=\"assets/molabs-logo.png\" alt=\"\" width=\"122\" height=\"25\" style=\"opacity:.45\"></div>"
     ],
     "kw": {}
    },
@@ -4848,20 +5107,20 @@
     "args": [
      [
       [
-       "<span class=\"fill\">number</span>",
-       "<span class=\"fill\">measure</span>"
+       "20+",
+       "Clients served"
       ],
       [
-       "<span class=\"fill\">number</span>",
-       "<span class=\"fill\">measure</span>"
+       "30+",
+       "Projects delivered"
       ],
       [
-       "<span class=\"fill\">number</span>",
-       "<span class=\"fill\">measure</span>"
+       "15 years",
+       "Combined team experience"
       ],
       [
-       "<span class=\"fill\">number</span>",
-       "<span class=\"fill\">measure</span>"
+       "12 to 15",
+       "People on the team"
       ]
      ]
     ],
@@ -4869,7 +5128,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Keep reading</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"careers.html\"><b>Careers</b><span>Join the team</span></a></li><li><a href=\"partners.html\"><b>Our ERPNext partnership</b><span>Where we stand with Frappe</span></a></li></ul>\n  </section>"
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Keep reading</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"careers.html\"><b>Careers</b><span>Join the team</span></a></li><li><a href=\"partners.html\"><b>Molabs and Frappe</b><span>Where we stand with Frappe</span></a></li></ul>\n  </section>"
    },
    {
     "t": "cta",
@@ -4887,15 +5146,15 @@
    {
     "t": "hero",
     "args": [
-     "Our ERPNext partnership",
+     "Molabs and Frappe",
      "We say plainly where we stand with Frappe, the makers of ERPNext.",
-     "Company / Our ERPNext partnership"
+     "Company / Molabs and Frappe"
     ],
     "kw": {}
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\"><div class=\"prose rise\"><h2>Our status</h2><p><span class=\"fill\">State Molabs’ actual relationship with Frappe here, in your own words. Do not name a partner tier unless it is true.</span></p><h2>What that means for you</h2><p>ERPNext is open source. You can read the source, host it yourself and leave at any time.</p></div></section>"
+    "html": "  <section class=\"container gap-section\"><div class=\"prose rise\"><h2>Our status</h2><p>Molabs is an independent consultancy that sets up, hosts and supports ERPNext, the open-source software made by Frappe Technologies. We do not claim any official, certified or partner status with Frappe.</p><h2>What that means for you</h2><p>ERPNext is open source. You can read the source, host it yourself and leave at any time.</p></div></section>"
    },
    {
     "t": "html",
@@ -5010,7 +5269,7 @@
       ],
       [
        "Do I need to give my details?",
-       "<span class=\"fill\">sign-in policy to decide</span>"
+       "No. The guides are free to read without signing in."
       ]
      ],
      "Questions about the guides"
@@ -5053,7 +5312,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Where each market stands</h2></div>\n    <div class=\"svc-rows\"><div class=\"svc-row svc-row--static rise\"><span class=\"svc-row__n\">01</span><h3>United Arab Emirates</h3><p>Under the published timetable, businesses below AED 50M turnover appoint a provider by 31 March 2027 and go live by 1 July 2027 (<span class=\"fill\">dates to verify</span>). We begin with your invoice data.</p></div><div class=\"svc-row svc-row--static rise\"><span class=\"svc-row__n\">02</span><h3>Saudi Arabia</h3><p>ZATCA brings e-invoicing in waves by company size. We work out which wave applies to you and plan backwards from it.</p></div><div class=\"svc-row svc-row--static rise\"><span class=\"svc-row__n\">03</span><h3>Everywhere</h3><p>Every invoice needs complete customer, item and tax data. We tidy the master records before the first live invoice.</p></div></div>\n  </section>"
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Where each market stands</h2></div>\n    <div class=\"svc-rows\"><div class=\"svc-row svc-row--static rise\"><span class=\"svc-row__n\">01</span><h3>United Arab Emirates</h3><p>Under the published timetable, businesses with revenue of AED 50M or more go live from 1 January 2027, and smaller businesses appoint a provider by 31 March 2027 and go live from 1 July 2027 (as published by the Ministry of Finance; check the current timetable). We begin with your invoice data.</p></div><div class=\"svc-row svc-row--static rise\"><span class=\"svc-row__n\">02</span><h3>Saudi Arabia</h3><p>ZATCA brings e-invoicing in waves by company size. We work out which wave applies to you and plan backwards from it.</p></div><div class=\"svc-row svc-row--static rise\"><span class=\"svc-row__n\">03</span><h3>Everywhere</h3><p>Every invoice needs complete customer, item and tax data. We tidy the master records before the first live invoice.</p></div></div>\n  </section>"
    },
    {
     "t": "steps",
@@ -5086,7 +5345,7 @@
      [
       [
        "Do you connect to a provider?",
-       "<span class=\"fill\">provider integration to confirm</span> We review data and workflow readiness; we do not claim certification."
+       "We review your data and workflow readiness before you choose a provider. We do not claim certification or accreditation as an e-invoicing provider."
       ],
       [
        "Which dates apply to us?",
@@ -5163,7 +5422,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
@@ -5240,7 +5499,7 @@
       ],
       [
        "What do we pay after setup?",
-       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: <span class=\"fill\">yearly fee to confirm</span>."
+       "One managed fee a year. Hosting, backups and monitoring are inside it. Starting price: from AED 15,000 per year, negotiable."
       ],
       [
        "Do you charge for each user?",
