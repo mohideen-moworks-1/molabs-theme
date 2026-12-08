@@ -5205,7 +5205,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Start reading</h2></div>\n    <div class=\"svc-rows\"><a class=\"svc-row rise\" href=\"guide-uae.html\"><span class=\"svc-row__n\">01</span><h3>Choosing ERP software in the UAE</h3><p>What to ask, what to compare and what to avoid.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-saudi.html\"><span class=\"svc-row__n\">02</span><h3>Choosing ERP software in Saudi Arabia</h3><p>The same questions, with ZATCA in mind.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"why-open-source.html\"><span class=\"svc-row__n\">03</span><h3>Why open-source ERPNext</h3><p>What open source means for cost, control and leaving.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"e-invoicing.html\"><span class=\"svc-row__n\">04</span><h3>E-invoicing in the UAE and Saudi Arabia</h3><p>What changes for finance teams, and what to prepare.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"demo.html\"><span class=\"svc-row__n\">05</span><h3>A tour of the modules</h3><p>Every module, on a sample desk.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div>\n  </section>"
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Start reading</h2></div>\n    <div class=\"svc-rows\"><a class=\"svc-row rise\" href=\"guide-uae.html\"><span class=\"svc-row__n\">01</span><h3>Choosing ERP software in the UAE</h3><p>What to ask, what to compare and what to avoid.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-saudi.html\"><span class=\"svc-row__n\">02</span><h3>Choosing ERP software in Saudi Arabia</h3><p>The same questions, with ZATCA in mind.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"why-open-source.html\"><span class=\"svc-row__n\">03</span><h3>Why open-source ERPNext</h3><p>What open source means for cost, control and leaving.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"e-invoicing.html\"><span class=\"svc-row__n\">04</span><h3>E-invoicing in the UAE and Saudi Arabia</h3><p>What changes for finance teams, and what to prepare.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-zatca-phase-2.html\"><span class=\"svc-row__n\">05</span><h3>ZATCA Phase 2 and ERPNext</h3><p>What your invoice data needs in Saudi Arabia.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"demo.html\"><span class=\"svc-row__n\">06</span><h3>A tour of the modules</h3><p>Every module, on a sample desk.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div>\n  </section>"
    },
    {
     "t": "cards",
@@ -5728,6 +5728,141 @@
    {
     "t": "html",
     "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Related</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"erp-uae.html\"><b>ERPNext in the UAE</b><span>Setup, hosting and support</span></a></li><li><a href=\"services.html\"><b>ERPNext services</b><span>Everything we do</span></a></li><li><a href=\"tailoring.html\"><b>Tailoring</b><span>Fields, workflows and print formats</span></a></li><li><a href=\"pricing.html\"><b>Pricing</b><span>Fixed setup, one yearly fee</span></a></li></ul>\n  </section>"
+   },
+   {
+    "t": "cta",
+    "args": [],
+    "kw": {}
+   }
+  ]
+ },
+ "guide-zatca-phase-2.html": {
+  "file": "guide-zatca-phase-2.html",
+  "title": "ZATCA Phase 2 and ERPNext in Saudi Arabia | Molabs",
+  "desc": "What ZATCA Phase 2 (the integration phase) asks of your invoice data in Saudi Arabia, and how Molabs reviews an ERPNext set-up before you pick a provider.",
+  "cls": "",
+  "sections": [
+   {
+    "t": "hero",
+    "args": [
+     "ZATCA Phase 2 e-invoicing: get your ERPNext invoice data ready",
+     "ZATCA Phase 2 is the integration phase of e-invoicing in Saudi Arabia. Before any provider or connector, your invoices need complete customer, item and tax data. We review your ERPNext set-up for that.",
+     "Guides / Saudi e-invoicing",
+     [
+      [
+       "Send my user count",
+       "#send",
+       "ink"
+      ],
+      [
+       "See pricing",
+       "pricing.html",
+       "grey"
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "split",
+    "args": [
+     "What Phase 2 changes",
+     "From a printed invoice to a structured one",
+     "Phase 1 was about generating invoices in a structured form and keeping them. Phase 2 adds integration with ZATCA systems. Which companies fall in which wave, and when, is set by ZATCA, so check your own wave and dates on zatca.gov.sa before you plan.",
+     [
+      "Customer VAT number and address on every B2B invoice",
+      "Item names, units and tax category set once, not typed per invoice",
+      "Credit notes tied to the original invoice",
+      "A record of every invoice that cannot be edited quietly afterwards"
+     ],
+     {
+      "t": "vis_table",
+      "args": [
+       "What we check in ERPNext",
+       [
+        "Area",
+        "What we look for"
+       ],
+       [
+        [
+         "Customer master",
+         "VAT number, address, buyer details complete"
+        ],
+        [
+         "Item master",
+         "Names, units and tax category consistent"
+        ],
+        [
+         "Sales invoice",
+         "Tax template applied, no manual overrides"
+        ],
+        [
+         "Credit notes",
+         "Linked to the invoice they correct"
+        ]
+       ],
+       "A data review, not a certification"
+      ],
+      "kw": {}
+     }
+    ],
+    "kw": {}
+   },
+   {
+    "t": "cards",
+    "args": [
+     "How we help",
+     [
+      [
+       "check",
+       "A data review first",
+       "We read your ERPNext masters and recent invoices and list what is missing or inconsistent, in plain words, with the fix for each."
+      ],
+      [
+       "layers",
+       "Clean-up before connection",
+       "Missing VAT numbers, duplicate customers and loose tax templates are fixed in ERPNext first. A provider cannot fix bad data for you."
+      ],
+      [
+       "shield",
+       "You choose the provider",
+       "We do not claim a ZATCA integration or an approved-provider link today. If you pick a provider, we scope the connection as a separate piece of work and quote it before we start."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "faq",
+    "args": [
+     [
+      [
+       "What is ZATCA Phase 2?",
+       "It is the integration phase of Saudi e-invoicing, run by the Zakat, Tax and Customs Authority. Read the current requirements on zatca.gov.sa."
+      ],
+      [
+       "Is my company in the current wave?",
+       "ZATCA announces waves by company size and date. We cannot tell you your wave. Check with ZATCA or your tax adviser."
+      ],
+      [
+       "Does Molabs connect ERPNext to ZATCA?",
+       "Not as a ready product today. We review your data and set-up, and scope any connection with the provider you choose as separate work."
+      ],
+      [
+       "Is a data review a certification?",
+       "No. It is a review of your ERPNext data and tax set-up. It does not certify anything."
+      ],
+      [
+       "What does it cost?",
+       "Setup is a fixed price from SAR 25,000 after we hear your user count and scope, then one yearly fee. There are no per-user licence fees."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Related</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"erp-saudi.html\"><b>ERPNext in Saudi Arabia</b><span>Setup, hosting and support</span></a></li><li><a href=\"e-invoicing.html\"><b>E-invoicing overview</b><span>UAE and Saudi Arabia</span></a></li><li><a href=\"guide-saudi.html\"><b>Choosing ERP in Saudi Arabia</b><span>The same questions, with ZATCA in mind</span></a></li><li><a href=\"pricing.html\"><b>Pricing</b><span>Fixed setup, one yearly fee</span></a></li></ul>\n  </section>"
    },
    {
     "t": "cta",
