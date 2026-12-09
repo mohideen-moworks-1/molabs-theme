@@ -5205,7 +5205,7 @@
    },
    {
     "t": "html",
-    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Start reading</h2></div>\n    <div class=\"svc-rows\"><a class=\"svc-row rise\" href=\"guide-uae.html\"><span class=\"svc-row__n\">01</span><h3>Choosing ERP software in the UAE</h3><p>What to ask, what to compare and what to avoid.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-saudi.html\"><span class=\"svc-row__n\">02</span><h3>Choosing ERP software in Saudi Arabia</h3><p>The same questions, with ZATCA in mind.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"why-open-source.html\"><span class=\"svc-row__n\">03</span><h3>Why open-source ERPNext</h3><p>What open source means for cost, control and leaving.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"e-invoicing.html\"><span class=\"svc-row__n\">04</span><h3>E-invoicing in the UAE and Saudi Arabia</h3><p>What changes for finance teams, and what to prepare.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-zatca-phase-2.html\"><span class=\"svc-row__n\">05</span><h3>ZATCA Phase 2 and ERPNext</h3><p>What your invoice data needs in Saudi Arabia.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"demo.html\"><span class=\"svc-row__n\">06</span><h3>A tour of the modules</h3><p>Every module, on a sample desk.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div>\n  </section>"
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Start reading</h2></div>\n    <div class=\"svc-rows\"><a class=\"svc-row rise\" href=\"guide-uae.html\"><span class=\"svc-row__n\">01</span><h3>Choosing ERP software in the UAE</h3><p>What to ask, what to compare and what to avoid.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-saudi.html\"><span class=\"svc-row__n\">02</span><h3>Choosing ERP software in Saudi Arabia</h3><p>The same questions, with ZATCA in mind.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"why-open-source.html\"><span class=\"svc-row__n\">03</span><h3>Why open-source ERPNext</h3><p>What open source means for cost, control and leaving.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"e-invoicing.html\"><span class=\"svc-row__n\">04</span><h3>E-invoicing in the UAE and Saudi Arabia</h3><p>What changes for finance teams, and what to prepare.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-zatca-phase-2.html\"><span class=\"svc-row__n\">05</span><h3>ZATCA Phase 2 and ERPNext</h3><p>What your invoice data needs in Saudi Arabia.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"guide-uae-pint-ae.html\"><span class=\"svc-row__n\">06</span><h3>UAE PINT AE and ERPNext</h3><p>What your invoice data needs in the UAE.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a><a class=\"svc-row rise\" href=\"demo.html\"><span class=\"svc-row__n\">07</span><h3>A tour of the modules</h3><p>Every module, on a sample desk.</p><span class=\"go\">Open <svg class=\"ico\" aria-hidden=\"true\"><use href=\"#i-arrow\"/></svg></span></a></div>\n  </section>"
    },
    {
     "t": "cards",
@@ -5863,6 +5863,141 @@
    {
     "t": "html",
     "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Related</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"erp-saudi.html\"><b>ERPNext in Saudi Arabia</b><span>Setup, hosting and support</span></a></li><li><a href=\"e-invoicing.html\"><b>E-invoicing overview</b><span>UAE and Saudi Arabia</span></a></li><li><a href=\"guide-saudi.html\"><b>Choosing ERP in Saudi Arabia</b><span>The same questions, with ZATCA in mind</span></a></li><li><a href=\"pricing.html\"><b>Pricing</b><span>Fixed setup, one yearly fee</span></a></li></ul>\n  </section>"
+   },
+   {
+    "t": "cta",
+    "args": [],
+    "kw": {}
+   }
+  ]
+ },
+ "guide-uae-pint-ae.html": {
+  "file": "guide-uae-pint-ae.html",
+  "title": "UAE PINT AE E-Invoicing and ERPNext | Molabs",
+  "desc": "What the UAE PINT AE e-invoice format asks of your ERPNext data, and how Molabs reviews customers, items and tax set-up before you choose a provider.",
+  "cls": "",
+  "sections": [
+   {
+    "t": "hero",
+    "args": [
+     "UAE e-invoicing (PINT AE): get your ERPNext invoice data ready",
+     "PINT AE is the structured invoice format behind e-invoicing in the UAE. Before you pick a provider, your invoices need complete buyer, item and tax data. We review your ERPNext set-up for that.",
+     "Guides / UAE e-invoicing",
+     [
+      [
+       "Send my user count",
+       "#send",
+       "ink"
+      ],
+      [
+       "See pricing",
+       "pricing.html",
+       "grey"
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "split",
+    "args": [
+     "What PINT AE asks of you",
+     "From a PDF invoice to a structured one",
+     "Under UAE e-invoicing, an invoice is a structured data file, not a PDF. PINT AE is the format that sets which fields it carries. Which companies must comply, and from when, is set by the Ministry of Finance, so check your own dates on mof.gov.ae before you plan.",
+     [
+      "Buyer name, address and tax registration number on every B2B invoice",
+      "Item names, units and VAT category set once, not typed per invoice",
+      "Credit notes tied to the invoice they correct",
+      "Invoice numbers that run in order with no gaps"
+     ],
+     {
+      "t": "vis_table",
+      "args": [
+       "What we check in ERPNext",
+       [
+        "Area",
+        "What we look for"
+       ],
+       [
+        [
+         "Customer master",
+         "Tax registration number, address, buyer details complete"
+        ],
+        [
+         "Item master",
+         "Names, units and VAT category consistent"
+        ],
+        [
+         "Sales invoice",
+         "VAT template applied, no manual overrides"
+        ],
+        [
+         "Credit notes",
+         "Linked to the invoice they correct"
+        ]
+       ],
+       "A data review, not a certification"
+      ],
+      "kw": {}
+     }
+    ],
+    "kw": {}
+   },
+   {
+    "t": "cards",
+    "args": [
+     "How we help",
+     [
+      [
+       "check",
+       "A data review first",
+       "We read your ERPNext masters and recent invoices and list what is missing or inconsistent, in plain words, with the fix for each."
+      ],
+      [
+       "layers",
+       "Clean-up before connection",
+       "Missing registration numbers, duplicate customers and loose VAT templates are fixed in ERPNext first. A provider cannot fix bad data for you."
+      ],
+      [
+       "shield",
+       "You choose the provider",
+       "We do not claim an accredited-provider link or a ready PINT AE export today. If you pick a provider, we scope the connection as separate work and quote it before we start."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "faq",
+    "args": [
+     [
+      [
+       "What is PINT AE?",
+       "It is the UAE e-invoice data format, a structured set of invoice fields. Read the current specification and rules from the Ministry of Finance."
+      ],
+      [
+       "When does my company have to comply?",
+       "Dates depend on company size and are set by the Ministry of Finance. We cannot tell you your date. Check with the Ministry or your tax adviser."
+      ],
+      [
+       "Does Molabs send invoices to the UAE tax system?",
+       "No. We review your data and set-up, and scope any connection with the provider you choose as separate work."
+      ],
+      [
+       "Is a data review a certification?",
+       "No. It is a review of your ERPNext data and VAT set-up. It does not certify anything."
+      ],
+      [
+       "What does it cost?",
+       "Setup is a fixed price from AED 25,000 after we hear your user count and scope, then one yearly fee. There are no per-user licence fees."
+      ]
+     ]
+    ],
+    "kw": {}
+   },
+   {
+    "t": "html",
+    "html": "  <section class=\"container gap-section\">\n    <div class=\"head rise\"><h2>Related</h2></div>\n    <ul class=\"ind-grid\"><li><a href=\"erp-uae.html\"><b>ERPNext in the UAE</b><span>Setup, hosting and support</span></a></li><li><a href=\"e-invoicing.html\"><b>E-invoicing overview</b><span>UAE and Saudi Arabia</span></a></li><li><a href=\"guide-zatca-phase-2.html\"><b>ZATCA Phase 2 and ERPNext</b><span>The Saudi equivalent</span></a></li><li><a href=\"pricing.html\"><b>Pricing</b><span>Fixed setup, one yearly fee</span></a></li></ul>\n  </section>"
    },
    {
     "t": "cta",
